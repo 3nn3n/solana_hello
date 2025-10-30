@@ -1,0 +1,15 @@
+[package]
+name = "solana_hello"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib"]
+name = "solana_hello"
+
+[dependencies]
+solana-program = "3.0.0"
+
+# 👇 Force the compiler to use a stable version of base64ct
+[dependencies.base64ct]
+version = "=1.7.3"
